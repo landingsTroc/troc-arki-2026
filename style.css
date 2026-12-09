@@ -140,3 +140,25 @@ footer a{font-size:.9rem}
 .broader-services .broader-link{color:#d7fb84}
 @media(max-width:760px){.service-lane,.support-grid{grid-template-columns:1fr}}
 @media(max-width:480px){.lane-work{grid-template-columns:1fr}}
+
+/* HubSpot form styled to match the booth sign-up design */
+#hubspot-form .hs-form{display:grid;grid-template-columns:1fr 1fr;gap:.55rem 1rem}
+#hubspot-form fieldset{display:contents;border:0;margin:0;padding:0;max-width:none}
+#hubspot-form .hs-form-field{margin:0;min-width:0;width:auto!important;float:none!important;padding:0!important}
+#hubspot-form .hs-form-field>label{display:block;font-size:.92rem;font-weight:700;margin-bottom:.2rem}
+#hubspot-form .hs-form-required{color:inherit}
+#hubspot-form .input{margin:0!important}
+#hubspot-form .hs-input{display:block;width:100%!important;min-height:42px;border:1px solid #8290a2;border-radius:5px;padding:.3rem .5rem;background:white;color:var(--ink);font:inherit}
+#hubspot-form .hs_email{order:3}
+#hubspot-form .hs_phone{order:4}
+#hubspot-form .hs_company{order:5}
+#hubspot-form .hs_jobtitle{order:6}
+#hubspot-form .hs_firstname{order:1}
+#hubspot-form .hs_lastname{order:2}
+#hubspot-form .hs_recaptcha,#hubspot-form .hs_submit,#hubspot-form .hs_error_rollup,#hubspot-form .legal-consent-container{grid-column:1/-1;order:10}
+#hubspot-form .hs_submit{order:11}
+#hubspot-form .hs-error-msgs{list-style:none;margin:.25rem 0 0;padding:0;font-size:.8rem;color:#b00020}
+#hubspot-form .hs-button{width:100%;min-height:45px;margin-top:.35rem;padding:.65rem 1.05rem;border:0;border-radius:6px;background:#ac0868;color:#fff;font:inherit;font-weight:750;cursor:pointer;-webkit-appearance:none;appearance:none}
+#hubspot-form .hs-button:hover{background:#8a0755}
+#hubspot-form .submitted-message{font-weight:600}
+@media(max-width:400px){#hubspot-form .hs-form{grid-template-columns:1fr}}
