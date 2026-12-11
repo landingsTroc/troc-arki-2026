@@ -24,6 +24,8 @@ if (formId) {
       onFormSubmitted() {
         status.textContent = "Thanks for connecting with T-ROC at ARKI. Our team will follow up after the show.";
         window.dataLayer?.push({ event: "arki_booth_signup_submitted" });
+        const base = location.pathname.replace(/\/?(index\.html)?$/, "/");
+        setTimeout(() => { location.href = base + "thanks/"; }, 300);
       }
     });
   });
